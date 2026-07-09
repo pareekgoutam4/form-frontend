@@ -32,11 +32,11 @@ function Dashboard() {
     }
   };
 
-  const copyLink = (id) => {
-    const link = `${window.location.origin}/form/${id}`;
-    navigator.clipboard.writeText(link);
-    alert("Form link copied:\n" + link);
-  };
+const copyLink = (id) => {
+  const link = `${window.location.origin}/#/form/${id}`;
+  navigator.clipboard.writeText(link);
+  alert("Form link copied:\n" + link);
+};
 
   return (
     <div className="dashboard-container">
